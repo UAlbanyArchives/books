@@ -37,7 +37,7 @@ gem 'bootsnap', '>= 1.1.0', require: false
 
 # Customizations
 #gem 'blacklight', '~> 8.0'
-gem 'blacklight', '~> 9.2.1'
+gem 'blacklight', '~> 9.3.0'
 gem 'blacklight_range_limit', '~> 9.0'
 gem 'font-awesome-sass', '~> 5.15'
 
