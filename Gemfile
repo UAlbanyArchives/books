@@ -46,7 +46,7 @@ grenander_path = ENV["GRENANDER_PATH"]
 if grenander_path && !grenander_path.empty?
   gem 'grenander', path: grenander_path
 else
-  gem 'grenander', git: 'https://github.com/UAlbanyArchives/grenander', branch: 'main'
+  gem 'grenander', git: 'https://github.com/UAlbanyArchives/grenander', branch: 'blacklight_9'
 end
 
 group :development, :test do
